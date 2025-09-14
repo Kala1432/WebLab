@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsPaper</title>
+    <style>
+        #container{
+            width: 95%;
+            overflow: auto;
+            margin: auto;
+            background-image: linear-gradient(#AB886D,#e4e0e1);
+        }
+
+        header{
+            text-align: center;
+        }
+        nav ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: #333;
+            overflow: hidden;
+        }
+
+        nav li{
+            float: left;
+        }
+
+        nav li a{
+            display: block;
+            text-decoration: none;
+            color: white;
+            padding: 15px 13px;
+            text-align: center;
+        }
+
+        nav li a:hover{
+            background-color: #999;
+        }
+        section{
+            width: 68%;
+            margin: 5px;
+            float: left;
+            padding: 5px;
+            border: solid 1pt black;
+            background-color: #AB886D;
+        }
+        aside{
+            display: inline-block;
+            margin: 5px;
+            padding: 5px;
+            width: 28%;
+            position: inherit;
+            border: solid 1pt black;
+            vertical-align: top;
+        }
+
+        footer{
+            margin-top: 10px;
+            width: 95%;
+            margin: auto;
+            height: 30px;
+            background-color:aquamarine;
+            text-align:center;
+        }
+
+        figure{
+            float: left;
+            margin-top: 0;
+            margin-right: 10px;
+            border-radius: 5px;
+            border: solid 1pt black;
+            background-color:crimson;
+        }
+
+        figcaption{
+            text-align: center;
+            color:beige;
+            font-weight: bold;
+        }
+
+        article{
+            height: 200px;
+            overflow: auto;
+            text-align: justify;
+            background-color: white;
+            margin: 5px;
+            padding: 5px;
+        }
+
+        h1,h2,h3{
+            color:purple;
+            text-shadow: 1px 1px #D6C0b3;
+        }
+
+        aside{
+            border: dotted 2px #D6C0B3;
+            background-image: radial-gradient(#E2BF83,#AB886D);
+        }
+        a{
+            text-shadow: none;
+        }
+
+        ul{
+            list-style: square;
+        }
+        hgroup{
+            background-color: #EDDFE0;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <img src="toi.png"  alt="Times of India" width="500px">
+            <nav role="navigation">
+                <ul>
+                    <li><a href="#latest news">latest News</a></li>
+                    <li><a href="#Techonolgy">tech</a></li>
+                     <li><a href="#entertainment">entertainment</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section>
+            <h2>latest news</h2>
+            <article>
+                <h3>TransUnion Cyberattack Exposes Millions of Americans</h3>
+                <figure>
+                    <img src="db.jpeg" alt="data breach" width="200px"/>
+                    <figcaption>data breach</figcaption>
+                </figure>
+TransUnion, one of the major credit reporting agencies in the U.S., recently became the latest victim of a widespread cyberattack linked to vulnerabilities in third-party Salesforce applications. Hackers associated with a group called ShinyHunters exploited these weaknesses to access sensitive information, including Social Security numbers, affecting approximately 4.4 million Americans. While the breach did not originate from Salesforce itself, it highlighted the risks posed by interconnected software platforms. TransUnion has since taken steps to contain the breach, notify affected consumers, and strengthen its cybersecurity measures. This incident serves as a reminder of the growing threat of cyberattacks on critical data repositories and the importance of robust security in the digital age.</article>
+                <article>
+                <h3>Judge Blocks Deportation of Guatemalan Migrant Children</h3>
+                <figure>
+                    <img src="MigrantsDay-visual-main.jpg" alt="migrant child news" width="200px"/>
+                    <figcaption>migrant child news</figcaption>
+                </figure>
+A federal judge recently issued a temporary injunction blocking the U.S. government from deporting hundreds of unaccompanied Guatemalan migrant children. The ruling came just as flights were scheduled to transport these children back to Guatemala, halting the deportations until further legal review. The judge emphasized the need to ensure proper protections and due process for these vulnerable minors, many of whom face dangerous conditions in their home country. The decision has significant implications for U.S. immigration policy, reflecting ongoing debates over border enforcement and humanitarian responsibilities. Advocacy groups praised the ruling as a vital safeguard for children's rights amidst an often harsh immigration system.</article>
+        </section>
+
+        <section id="tech">
+            <h2>Technology</h2>
+                  <article>
+                <h3>Artificial Intelligence</h3>
+                <figure>
+                    <img src="4.jpeg" alt="ai" width="200px"/>
+                    <figcaption>AI</figcaption>
+                </figure>
+    Most modern AI relies heavily on machine learning, a technique that enables computers to learn from large amounts of data without being explicitly programmed. Within this realm, deep learning uses neural networks inspired by the human brain to solve complex problems. Other important AI technologies include natural language processing, which allows machines to understand and generate human language, and computer vision, which enables the interpretation of images and videos.</article>
+                
+    
+    <article>
+                <h3>Smart locks</h3>
+                <figure>
+                    <img src="61cbT+YwvkL._UF1000,1000_QL80_.jpg" alt="smartlocks" width="200px"/>
+                    <figcaption>AI Lock</figcaption>
+                </figure>
+                Smart locks are revolutionizing home security by replacing traditional mechanical locks with advanced electronic systems that offer convenience, enhanced control, and improved safety. Unlike conventional locks that require physical keys, smart locks use technologies such as Bluetooth, Wi-Fi, or biometric sensors to grant access through smartphones, keypads, or even fingerprint scans. This innovation allows homeowners to lock or unlock their doors remotely, monitor who enters and exits in real time, and set temporary access codes for guests or service providers.
+    </article>
+</section>
+
+
+        <section id="tech">
+            <h2>entertainment</h2>
+                  <article>
+                <h3>Blockbuster Sequel Breaks Box Office Records on Opening Weekend/h3>
+                <figure>
+                    <img src="media-and-entertainment-industry-1024x516.png.webp" alt="ai" width="200px"/>
+                    <figcaption>cyclone Dana</figcaption>
+                </figure>
+The highly anticipated sequel to the hit action franchise smashed box office records this past weekend, earning over $150 million domestically in its first three days. Fans and critics alike praised the film’s thrilling stunts, compelling storyline, and strong performances by returning lead actors. This success marks a major win for the studio, which invested heavily in cutting-edge visual effects and a star-studded cast. The movie’s popularity has sparked buzz for future installments, solidifying the franchise’s place as one of Hollywood’s most lucrative properties. Industry experts believe this blockbuster momentum will continue throughout the fall season, drawing audiences back to theaters.</article>                
+    
+    <article>
+                <h3>Popular Streaming Series Renewed for Fourth Season Amid Growing Fanbase</h3>
+                <figure>
+                    <img src="stream.png" alt="smartlocks" width="200px"/>
+                    <figcaption>smart locks</figcaption>
+                </figure>
+The hit streaming series that captivated audiences worldwide with its blend of drama and dark humor has officially been renewed for a fourth season. The show’s creators expressed excitement about continuing the story and expanding on complex character arcs that have kept viewers hooked. The series has garnered critical acclaim for its sharp writing and strong performances, leading to multiple award nominations. Streaming platform executives credit the show’s steady growth in subscribers and social media buzz as key reasons for greenlighting another season. Fans are eagerly awaiting new episodes, expected to premiere early next year. </article>
+</section>
+
+<aside>
+    <hgroup>
+        <h3><a href="#latest news">TransUnion Cyberattack Exposes Millions of Americans</a></h3>
+        <h3><a href="#Technology">Technology</a></h3>
+        <h3><a href="#entertainment"></a>entertainment</h3>
+    </hgroup>
+
+    <figure>
+  <img src="Die-with-memories-not-dreams..jpg" alt="quote1" width="100">
+</figure>
+
+<figure>
+  <img src="life-quotes-roy-t-bennett-1665419727.png.avif" alt="quote2" width="100">
+</figure>
+
+<figure>
+  <img src="images.jpeg" alt="quote3" width="100">
+</figure>
+
+</aside>
+    </div>
+    <footer>Prabhu R H 1CR23CS133</footer>
+</body>
+</html>

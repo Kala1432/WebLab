@@ -1,0 +1,45 @@
+.name {
+    margin-bottom: 15px;
+}
+
+.dob1{
+    color: blue;
+    margin-bottom: 15px;
+
+}
+.beverage{
+    margin-bottom: 15px;
+}
+.language{
+    margin-bottom: 15px;
+}
+.gender{
+    margin-bottom: 15px;
+}
+.address{
+
+    resize: none;
+    width: 300px;
+    height: 100px;
+    
+}
+.range{
+    margin-bottom: 15px;
+}
+.file{
+    margin-bottom: 15px; 
+    margin-left: 10px;
+}
+.btrReg{
+    margin-bottom: 105px;
+}
+.btnClr {
+    margin-right: 10px;
+    margin-bottom: 105px;
+}
+
+.form {
+    margin: 0 auto;
+    width: fit-content;
+
+}

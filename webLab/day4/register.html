@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+    <body bgcolor="yellow">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="form">
+        <table border="1">
+        <h1>Registration Page</h1>
+            Name:<input class="name" type="text"> <br>
+            <label class="dob">
+                DOB:<input class="dob1"type="date"><br>
+            </label>
+            Beverage:<select  class="beverage">
+                    <option>Select</option>
+                    <option>Water</option>
+                    <option>Coffee</option>
+                    <option>Tea</option>
+            </select><br>
+            Language Known:<input class="language" type="checkbox">
+            Nepali<input  type="checkbox">
+            Hindi<input type="checkbox">
+            English<input type="checkbox">
+            Kanada <br>
+
+            Gender:<input type="radio" class="gender" name="gen"> Male 
+            <input type="radio"  name="gen">Female<br>
+            Address:<textarea class="address" rows="15" cols="40"></textarea><br>
+
+            Range:<input type="range" class="range"><br>
+            Choose a color:<input type="color" class="color"><br>
+            Select a File:<input type="file" class="file"><br>
+            <Button class="btnReg">Register</Button>
+            <Button clas="btnClr">clear</Button>
+
+    </form>
+    
+</body>
+</html>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js">
+</script>
+
+<!-- <script>
+    $(function(){
+        var dtToday=new Date();
+        var month=dtToday.getMonth();
+        var date=dtToday.getDate();
+        var year=dtToday.getFullYear();
+        
+        if(month <10){
+            month='0' +month.toString();
+        }
+        if(date <10){
+            date='0' + date.toString();
+        }
+
+        var maxDate = year +'-'+month + '-'+day;
+        $('.dob').attr('max',maxDate);
+    });
+</script> -->
+<script>
+$(function() {
+    var dtToday = new Date();
+    var month = dtToday.getMonth(); 
+    var date = dtToday.getDate();
+    var year = dtToday.getFullYear();
+    if(month < 10) {
+        month = '0' + month.toString();
+    }
+    if(date < 10) {
+        date = '0' + date.toString();
+    }
+    var maxDate = year + '-' + month + '-' + date;
+    $('.dob1').attr('max', maxDate);
+});
+</script>

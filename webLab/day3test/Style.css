@@ -1,0 +1,57 @@
+
+.secondpage{
+     color:plum;
+     text-align: center;
+     padding: 10px;
+     background-color:greenyellow;
+}
+#demo{
+    color: blue;
+    text-decoration: underline;
+    text-align: center;
+     padding: 10px;
+     background-color:gray;
+}
+.image {
+    width: 120px;   /* fixed width */
+    height: 150px;  /* fixed height for pp size */
+    object-fit: cover; /* crops proportionally without stretching */
+    border-radius: 10px;
+}
+
+#p{
+    color:red;
+}
+.about-link{
+    display: block;  
+    margin-top: 10px;
+    color: #2a7ae2;
+    text-decoration: none;
+    font-weight: bold;
+}
+.span{
+    color:red;
+}
+#container {
+    width: 300px;           
+    padding: 20px;           
+    border: 2px solid #333;  
+    background-color: #f0f0f0; 
+    font-family: Arial, sans-serif;
+    color: #333;             
+    border-radius: 8px;      
+}
+.event-time {
+  color: #007BFF;
+  font-weight: bold;
+  background-color: #eef6ff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-family: 'Segoe UI', sans-serif;
+}
+hr {
+  border: none;            
+  height: 2px;             
+  background-color: #333;  
+  margin: 20px 0;         
+}
